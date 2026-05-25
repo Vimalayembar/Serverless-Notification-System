@@ -1,0 +1,33 @@
+{
+  "name": "serverless-notification-system",
+  "version": "1.0.0",
+  "description": "A production-style serverless backend project built using AWS services. This system demonstrates how to design a scalable, event-driven architecture with authentication, message queues, and async processing.",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "build:producer": "esbuild producer/handler.ts --bundle --platform=node --target=node20 --outfile=dist/producer/handler.js",
+    "build:consumer": "esbuild consumer/handler.ts --bundle --platform=node --target=node20 --outfile=dist/consumer/handler.js",
+    "build:get-notifications": "esbuild get-notifications/handler.ts --bundle --platform=node --target=node20 --outfile=dist/get-notifications/handler.js",
+    "build": "npm run build:producer && npm run build:consumer && npm run build:get-notifications",
+    "build:deploy": "sam build && sam deploy",
+    "deploy:guided": "sam deploy --guided",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/aws-lambda": "^8.10.161",
+    "@types/node": "^25.5.2",
+    "esbuild": "^0.28.0",
+    "typescript": "^6.0.2"
+  },
+  "dependencies": {
+    "@aws-sdk/client-dynamodb": "^3.1024.0",
+    "@aws-sdk/client-sns": "^3.1024.0",
+    "@aws-sdk/client-sqs": "^3.1024.0",
+    "@aws-sdk/lib-dynamodb": "^3.1024.0"
+  }
+}

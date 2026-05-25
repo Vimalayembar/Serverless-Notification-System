@@ -1,0 +1,12 @@
+node_modules/   
+dist/
+.aws-sam/
+samconfig.toml
+*.zip
+docs/*.md
+docs/linkedin-posts/
+PROJECT_TRACKER.md
+.env
+README_Backup.md
+aws-reference.txt
+.DS_Store

@@ -1,0 +1,20 @@
+{
+    "Records": [                                                               
+      {
+        "messageId": "059f36b4-87a3-44ab-83d2-661975830a7d",
+        "receiptHandle": "AQEBwJnKyrHigUMZj6reyNurHz9Cl8a5ZvxAqKmNJ5/5V4xO9Lc5PtNMa3XTBH4cNP8ij61saSyOEZRzMoiFnb6oa3f7zg1EW6Wqrfe4H6mSIoIbA==",
+        "body": "{\"message\":\"Hello from the notification system\",\"email\":\"test@example.com\",\"messageId\":\"abc-123\",\"timestamp\":\"2026-04-04T10:00:00.000Z\"}",
+        "attributes": {
+          "ApproximateReceiveCount": "1",
+          "SentTimestamp": "1545082649183",
+          "SenderId": "AIDAIENQZJOLO23YVJ4VO",
+          "ApproximateFirstReceiveTimestamp": "1545082649185"
+        },
+        "messageAttributes": {},
+        "md5OfBody": "e4e68fb7bd0e697a0ae8f1bb342846b0",
+        "eventSource": "aws:sqs",
+        "eventSourceARN": "arn:aws:sqs:us-east-1:123456789012:notification-queue",
+        "awsRegion": "us-east-1"
+      }
+    ]
+}
