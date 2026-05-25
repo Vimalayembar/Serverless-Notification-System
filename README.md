@@ -322,11 +322,3 @@ All services used are pay-per-use — zero cost at zero traffic.
 
 ---
 
-## Author
-
-**Arif Iqbal** — Software Engineer
-
----
-
-> Infrastructure fully defined as code via AWS SAM.
-> Designed for operational simplicity: stateless compute, managed services, zero servers to provision or maintain.
